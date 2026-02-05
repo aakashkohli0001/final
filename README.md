@@ -9,3 +9,4 @@ Currently, two official plugins are available:
 # kitt1
 # birthday
 # birth
+# final
